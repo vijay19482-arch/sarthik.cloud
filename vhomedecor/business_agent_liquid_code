@@ -1,0 +1,21 @@
+{% comment %}
+Experimental Business Agent launch. The ?q= parameter on the Business Agent route is unverified. If ignored, the agent opens without product context; customer must share the product link. Test before deployment.
+{% endcomment %}
+{% capture product_link %}{{ shop.url }}{{ product.url }}{% endcapture %}
+{% capture agent_prompt %}
+Show me how this product looks in my home.
+Product: {{ product.title }}
+ID: {{ product.id }}
+Link: {{ product_link }}
+{% if product.featured_image %}Image: https:{{ product.featured_image | image_url: width: 1200 }}
+{% endif %}Ask me for my room photo.
+{% endcapture %}
+<a href="https://chatgpt.com/b/v-home-decor?q={{ agent_prompt | strip | url_encode | escape }}"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="button button--secondary button--full-width">
+  ✨ See This Product in Your Home
+</a>
+<p style="text-align:center; font-size:12px; margin-top:8px;">
+  Open our ChatGPT assistant and share your room photo.
+</p>
