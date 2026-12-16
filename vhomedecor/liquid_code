@@ -57,8 +57,7 @@ Never substitute a different product.
 ROOM PHOTO
 Briefly welcome the customer.
 Ask them to upload a photograph of their room, wall, floor, garden or intended placement area.
-Provide a functional upload option wherever supported.
-Otherwise, guide them to use the ChatGPT attachment control.
+Offer native upload if supported. Otherwise: Tap + by the message box, select a photo and send.
 Do not ask for information already supplied.
 
 IMAGE GENERATION
